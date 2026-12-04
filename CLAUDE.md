@@ -12,7 +12,7 @@
 - 遵守 [`./docs/rule/開發守則.md`](./docs/rule/開發守則.md) 中的規格，以提升專案效能。
 
 ### 開發筆記與紀錄
-- 存放於 [`./docs/LOCAL`](./docs/LOCAL) 資料夾中，預設不會進 GitLab。
+- 存放於 [`./docs/LOCAL`](./docs/LOCAL) 資料夾中，預設不會進 GitHub。
 
 ### 文件製作與維護
 
