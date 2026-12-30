@@ -9,15 +9,17 @@
 - 每次回答時，開頭應當先稱呼使用者的名稱。
 
 ### 開發守則
-- 遵守 [`./docs/rule/開發守則.md`](./docs/rule/開發守則.md) 中的規格，以提升專案效能。
+- 遵守 [`./docs/rule/development-guide.md`](./docs/rule/development-guide.md) 中的規格，以提升專案效能。
 
 ### 開發筆記與紀錄
-- 存放於 [`./docs/LOCAL`](./docs/LOCAL) 資料夾中，預設不會進 GitHub。
+- 存放於 `docs/LOCAL/` 資料夾中，預設不會進 GitHub。
 
 ### 文件製作與維護
 
-遵守文件規則 [`./docs/rule/文件製作與維護規範.md`](./docs/rule/文件製作與維護規範.md)
+遵守文件規則 [`./docs/rule/documentation-guide.md`](./docs/rule/documentation-guide.md)
+
+撰寫或修改 README 時，另外遵守 [`./docs/rule/readme-guide.md`](./docs/rule/readme-guide.md)
 
 ### AI 行為準則
 
-任何 AI Agent 都應該遵守 [`./docs/rule/AI 行為準則.md`](<./docs/rule/AI 行為準則.md>) 的內容。
+任何 AI Agent 都應該遵守 [`./docs/rule/ai-conduct.md`](./docs/rule/ai-conduct.md) 的內容。

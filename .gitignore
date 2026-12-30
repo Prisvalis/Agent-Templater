@@ -1,0 +1,18 @@
+# 個人開發筆記
+docs/LOCAL/
+
+# 憑證與本機設定
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# 建置產物與系統檔案
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.o
+*.exe
