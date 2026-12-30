@@ -24,6 +24,7 @@
 - 在進行新的修改時，需要建立新的分支進行操作，忌諱直接對主分支修改。
 - 在功能分支上小步 commit，並 push 該分支；開 PR 前先整理 commit 並檢視文件。
 - 不得直接 push 到主分支，不得 force push；push 前先通過 lint 與測試。
+- 不 commit 執行檔、`.o`、`.pyc`、`.DS_Store`、量測資料與憑證。
 
 
 ## 針對 Python 程式碼(補充規則):

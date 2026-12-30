@@ -1,7 +1,16 @@
+# 專案規格
+
+本文件定義專案的目標、架構與約束，給開發者與 AI Agent 在專案開始前填寫。公開 README 的寫法見 [README 撰寫規範](./readme-guide.md)。
+
 ## Project Overview
-> 一句話說明這個專案是什麼、做什麼用
+> 一句話說明：為〔對象〕，把〔輸入〕變成〔結果〕的〔類型〕
 - Project: 
 - Purpose: 
+- Type: （硬體採集 / 網頁應用 / 研究專案 / Terraform / 腳本工具 / 範本）
+- Main project: （是 / 否；決定 README 是否需要中英兩版）
+- Verification status: （已於實機驗證 / 以模擬資料測試 / 尚未驗證）
+- Team & contributions: 
+- License: 
 - Owner: 
 - Date: 
 
@@ -65,6 +74,11 @@ config/     -
 ## Reference Docs
 > 指向 docs/ 資料夾，讓 Claude 自行判斷是否需要讀
 > 優先用指標，不要把內容直接複製貼進來
+> 各文件的建立時機見 [文件製作與維護規範](./documentation-guide.md)，只保留實際存在的項目
 - docs/architecture.md    - system design and component relationships
-- docs/api.md             - internal API contracts
+- docs/configuration.md   - all configuration fields
+- docs/deployment.md      - production deployment and backup
+- docs/api.md             - API endpoints, formats and error codes
+- docs/development.md     - development setup, testing and debugging
+- docs/experiments/       - experiment methods and full results
 - docs/conventions.md     - project-specific code patterns
